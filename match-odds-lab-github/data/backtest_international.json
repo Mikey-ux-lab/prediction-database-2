@@ -71,15 +71,15 @@
  "calibration": [
   {
    "bin": "0-10%",
-   "predicted": 0.0589,
-   "actual": 0.0396,
-   "n": 1035
+   "predicted": 0.059,
+   "actual": 0.0395,
+   "n": 1037
   },
   {
    "bin": "10-20%",
-   "predicted": 0.1516,
-   "actual": 0.1323,
-   "n": 1670
+   "predicted": 0.1517,
+   "actual": 0.1325,
+   "n": 1668
   },
   {
    "bin": "20-30%",
